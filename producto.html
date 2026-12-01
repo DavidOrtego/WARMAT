@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kimono Pearl Weave 450 GSM | WARMAT</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./build/index.css">
+</head>
+<body>
+  <!-- CABECERA -->
+  <header class="header">
+    <div class="header__container">
+      <button type="button" class="header__menu-btn" aria-label="Abrir menú">
+        <svg class="icon" viewBox="0 0 24 24">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="./index.html" class="header__logo">
+        <span class="header__logo-accent">WAR</span>MAT
+      </a>
+
+      <a href="#perfil" class="header__profile" aria-label="Perfil">
+        <svg class="icon" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20L7 15H17L19 20"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- NAVEGACIÓN: buscador y cesta -->
+  <nav class="toolbar" aria-label="Buscador y cesta">
+    <div class="toolbar__container">
+      <form class="search" role="search">
+        <input type="search" class="search__input" placeholder="Buscar productos" aria-label="Buscar productos">
+        <button type="submit" class="search__btn" aria-label="Buscar">
+          <svg class="icon" viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+            <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+      </form>
+
+      <a href="#carrito" class="cart" aria-label="Carrito">
+        <svg class="icon" viewBox="0 0 24 24">
+          <polygon points="5,8 19,8 20,21 4,21"></polygon>
+          <path d="M9 8V5H15V8"></path>
+          <line x1="9" y1="17" x2="15" y2="17"></line>
+        </svg>
+        <span class="cart__badge">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main">
+    <nav class="breadcrumbs" aria-label="Ruta">
+      <a href="./index.html" class="breadcrumbs__link">&lsaquo; Inicio</a>
+      <span>/</span>
+      <a href="./index.html#catalogo" class="breadcrumbs__link">Kimonos</a>
+      <span>/</span>
+      <span class="breadcrumbs__current">Producto</span>
+    </nav>
+
+    <article class="product-page">
+      <!-- Galería -->
+      <section class="product-page__gallery" aria-label="Fotos">
+        <figure class="product-page__image">
+          <svg class="icon icon--placeholder" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="16"></rect>
+            <polyline points="3,17 9,11 13,15 16,12 21,17"></polyline>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          </svg>
+        </figure>
+
+        <div class="product-page__thumbs">
+          <button type="button" class="product-page__thumb" aria-label="Foto 1">
+            <svg class="icon icon--sm" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16"></rect>
+              <polyline points="3,17 9,11 13,15 16,12 21,17"></polyline>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            </svg>
+          </button>
+          <button type="button" class="product-page__thumb" aria-label="Foto 2">
+            <svg class="icon icon--sm" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16"></rect>
+              <polyline points="3,17 9,11 13,15 16,12 21,17"></polyline>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            </svg>
+          </button>
+          <button type="button" class="product-page__thumb" aria-label="Foto 3">
+            <svg class="icon icon--sm" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16"></rect>
+              <polyline points="3,17 9,11 13,15 16,12 21,17"></polyline>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Info y compra -->
+      <section class="product-page__info" aria-label="Compra">
+        <div>
+          <p class="product-page__category">Kimonos · Jiu Jitsu</p>
+          <h1 class="product-page__title">Kimono Pearl Weave 450 GSM</h1>
+          <p class="product-page__price">119,90 €</p>
+        </div>
+
+        <div>
+          <div class="product-page__sizes-top">
+            <span>Talla</span>
+            <a href="#guia-tallas" class="product-page__guide">Guía de tallas</a>
+          </div>
+
+          <div class="product-page__sizes-grid">
+            <button type="button" class="product-page__size">A0</button>
+            <button type="button" class="product-page__size">A1</button>
+            <button type="button" class="product-page__size">A2</button>
+            <button type="button" class="product-page__size">A3</button>
+            <button type="button" class="product-page__size">A4</button>
+          </div>
+        </div>
+
+        <div>
+          <span class="product-page__label">Cantidad</span>
+
+          <div class="product-page__actions">
+            <div class="product-page__qty">
+              <button type="button" class="product-page__qty-btn" aria-label="Restar">&minus;</button>
+              <span class="product-page__qty-num">1</span>
+              <button type="button" class="product-page__qty-btn" aria-label="Sumar">+</button>
+            </div>
+
+            <button type="button" class="product-page__cta">Añadir al carrito</button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <section class="product-page__description">
+      <h2 class="product-page__desc-title">Descripción del producto</h2>
+      <p class="product-page__desc-text">Kimono para entrenar y competir en Jiu Jitsu.</p>
+      <p class="product-page__desc-text">Consulta la guía de tallas antes de elegir.</p>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="footer__container">
+      <p class="footer__brand">
+        <span class="footer__brand-accent">WAR</span>MAT
+      </p>
+
+      <ul class="footer__links">
+        <li><a href="#" class="footer__link">Guía de tallas</a></li>
+        <li><a href="#" class="footer__link">Envíos</a></li>
+        <li><a href="#" class="footer__link">Garantía</a></li>
+        <li><a href="#" class="footer__link">Aviso legal</a></li>
+      </ul>
+    </div>
+
+    <p class="footer__copy">&copy; 2026 WarMat Jiu Jitsu Co.</p>
+  </footer>
+</body>
+</html>

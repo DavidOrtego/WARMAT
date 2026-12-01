@@ -1,0 +1,51 @@
+@use '../base/variables' as *;
+
+// Pie de página
+.footer {
+  background: $surface;
+  border-top: 1px solid $border;
+  color: $gray;
+  font-size: 0.875rem;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__brand {
+    font-family: $font-title;
+    font-weight: 400;
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $white;
+  }
+
+  &__brand-accent { color: $red; }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
+
+  &__link:hover { color: $red-hover; }
+
+  &__copy {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    border-top: 1px solid rgba($gray, 0.16);
+    font-size: 0.78rem;
+  }
+}

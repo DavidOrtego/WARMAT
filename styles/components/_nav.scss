@@ -1,0 +1,53 @@
+@use '../base/variables' as *;
+
+// Barra nav
+.toolbar {
+  border-block: 1px solid $border;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+}
+
+// Icono del carrito
+.cart {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover { color: $red-hover; }
+
+  &__badge {
+    position: absolute;
+    top: 4px;
+    right: 2px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $red;
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+}
+
+// Migas de pan (Inicio/Kimono/Producto)
+.breadcrumbs {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: $gray;
+
+  &__link:hover { color: $red-hover; }
+  &__current { color: $white; }
+}
