@@ -1,0 +1,82 @@
+@use '../base/variables' as *;
+
+// Botón principal CTA ("Añadir al carrito")
+.product-page__cta {
+  flex: 1;
+  height: 48px;
+  background: $red;
+  border: none;
+  cursor: pointer;
+  font-family: $font-title;
+  font-weight: 400;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+
+  &:hover {
+    background: $red-hover;
+  }
+}
+
+// Botones de talla
+.product-page__size {
+  height: 44px;
+  background: $bg;
+  border: 1px solid $border;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    background: $red;
+    border-color: $red-hover;
+  }
+}
+
+// Botones - y + de cantidad
+.product-page__qty-btn {
+  width: 40px;
+  height: 48px;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+
+  &:hover {
+    color: $red-hover;
+  }
+}
+
+// Flechas y puntos del carrusel
+.carousel__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba($bg, 0.5);
+  border: 1px solid transparent;
+  cursor: pointer;
+
+  &:hover {
+    color: $red-hover;
+    border-color: $red-hover;
+  }
+
+  &--prev { left: 0.5rem; }
+  &--next { right: 0.5rem; }
+}
+
+.carousel__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  background: rgba($gray, 0.45);
+  cursor: pointer;
+
+  &:hover { background: $red-hover; }
+  &--active { background: $red; }
+}

@@ -1,0 +1,63 @@
+@use '../base/variables' as *;
+
+// Cabecera fija superior
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: $bg;
+
+  &__container {
+    max-width: 1200px;
+    height: 64px;
+    margin: 0 auto;
+    padding-inline: 1rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+
+  &__menu-btn {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    &:hover { color: $red-hover; }
+  }
+
+  &__logo {
+    justify-self: center;
+    font-family: $font-title;
+    font-weight: 400;
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+
+    @media (min-width: 768px) {
+      font-size: 2.35rem;
+    }
+  }
+
+  &__logo-accent { color: $red; }
+
+  &__profile {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: $surface;
+    border: 1px solid $border;
+
+    &:hover {
+      color: $red-hover;
+      border-color: $red-hover;
+    }
+  }
+}
